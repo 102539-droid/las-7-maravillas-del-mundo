@@ -1,0 +1,19 @@
+ATLAS INTERACTIVO - LAS 7 MARAVILLAS DEL MUNDO
+
+ARCHIVOS
+- index.html: página principal.
+- img/: fotografías y banderas utilizadas por la página.
+
+COMO ABRIR
+1. Descomprime atlas_maravillas.zip.
+2. Abre la carpeta atlas_maravillas.
+3. Haz doble clic en index.html.
+
+PARA PUBLICAR EN GITHUB PAGES
+1. Crea un repositorio nuevo en GitHub.
+2. Sube index.html y la carpeta img completa.
+3. En Settings > Pages, selecciona Deploy from a branch.
+4. Elige la rama main y la carpeta / (root), y guarda.
+
+IMPORTANTE
+Las fotografías fueron organizadas según el orden en que se enviaron. Los enlaces de video abren búsquedas de YouTube para cada maravilla; los enlaces de información llevan a sitios relacionados con cada destino.
